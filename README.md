@@ -15,6 +15,10 @@ Willkommen zu diesem Repository! Hier lerne ich, wie man mit GitHub und Pull Req
 3. Änderungen machen
 4. Pull Request öffnen
 
+## Mitmachen
+
+Beiträge sind willkommen! Bitte öffne ein Issue oder einen Pull Request.
+
 ## Lizenz
 
 MIT
